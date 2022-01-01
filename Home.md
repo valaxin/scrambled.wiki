@@ -1,12 +1,15 @@
 # scrambled
 
-a simple extendable discord bot
+A simple expandable bot for Discord.
 
 ---
 
-## Wiki
+## Topics
 
 - Configuration
-- Basic Usage
+- Basic Usage Example
 - Local Development
+- Local Deployment
 - VPS Deployment
+
+---
